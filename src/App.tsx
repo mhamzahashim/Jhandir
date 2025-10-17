@@ -1,8 +1,6 @@
-import { useState } from 'react'
 import './App.css'
 
 function App() {
-  const [selectedBranch, setSelectedBranch] = useState<string | null>(null)
 
   return (
     <div className="heritage-page">
@@ -110,7 +108,7 @@ function App() {
             {/* Arabian Origins */}
             <div className="chart-tier tier-1">
               <div className="tier-label">Arabian Origins • 7th Century CE</div>
-              <div className="chart-node primary" onClick={() => setSelectedBranch('quraysh')}>
+              <div className="chart-node primary">
                 <div className="node-badge">⚜</div>
                 <h3>QURAYSH</h3>
                 <p>The Noble Tribe of Mecca</p>
@@ -122,7 +120,7 @@ function App() {
             {/* Prophetic Line */}
             <div className="chart-tier tier-2">
               <div className="tier-label">The Prophetic Clan</div>
-              <div className="chart-node" onClick={() => setSelectedBranch('hashim')}>
+              <div className="chart-node">
                 <div className="node-badge">✦</div>
                 <h3>BANU HASHIM</h3>
                 <p>Clan of the Prophet ﷺ</p>
@@ -134,7 +132,7 @@ function App() {
             {/* Karbala Legacy */}
             <div className="chart-tier tier-3">
               <div className="tier-label">Karbala • 680 CE</div>
-              <div className="chart-node honored" onClick={() => setSelectedBranch('abbas')}>
+              <div className="chart-node honored">
                 <div className="node-badge">🏴</div>
                 <h3>HAZRAT ABBAS IBN ALI</h3>
                 <p>The Standard-Bearer</p>
@@ -147,7 +145,7 @@ function App() {
             {/* Community Identity */}
             <div className="chart-tier tier-4">
               <div className="tier-label">Community Identity Established</div>
-              <div className="chart-node community" onClick={() => setSelectedBranch('jhandir')}>
+              <div className="chart-node community">
                 <div className="node-badge">⚔</div>
                 <h3>JHANDIR COMMUNITY</h3>
                 <p>"Bearers of the Sacred Standard"</p>
@@ -159,7 +157,7 @@ function App() {
             {/* Migration to South Asia */}
             <div className="chart-tier tier-5">
               <div className="tier-label">Medieval Migration to the Subcontinent</div>
-              <div className="chart-node" onClick={() => setSelectedBranch('southasia')}>
+              <div className="chart-node">
                 <div className="node-badge">🕌</div>
                 <h3>SOUTH ASIAN SETTLEMENT</h3>
                 <p>Uch Sharif & Bahawalpur Corridor</p>
@@ -172,7 +170,7 @@ function App() {
             {/* Riverine Phase */}
             <div className="chart-tier tier-6">
               <div className="tier-label">Pastoral Era along the Rivers</div>
-              <div className="chart-node" onClick={() => setSelectedBranch('riverine')}>
+              <div className="chart-node">
                 <div className="node-badge">≋</div>
                 <h3>RIVERINE (HITHAR) PHASE</h3>
                 <p>Chenab & Sutlej Valleys</p>
@@ -186,38 +184,38 @@ function App() {
             <div className="chart-tier tier-7 final">
               <div className="tier-label">Canal Colonization & Permanent Settlement • Late 19th–20th Century</div>
               <div className="modern-settlements">
-                <div className="settlement-node" onClick={() => setSelectedBranch('jhang')}>
+                <div className="settlement-node">
                   <div className="settlement-marker">I</div>
                   <h4>Jhang</h4>
                   <p>Shorkot District</p>
                 </div>
-                <div className="settlement-node featured" onClick={() => setSelectedBranch('vehari')}>
+                <div className="settlement-node featured">
                   <div className="settlement-marker">II</div>
                   <h4>Vehari</h4>
                   <p>Sardarpur Jhandir</p>
                   <span className="distinction">⭐ Home of the Library</span>
                 </div>
-                <div className="settlement-node" onClick={() => setSelectedBranch('khanewal')}>
+                <div className="settlement-node">
                   <div className="settlement-marker">III</div>
                   <h4>Khanewal</h4>
                   <p>Agricultural Center</p>
                 </div>
-                <div className="settlement-node" onClick={() => setSelectedBranch('multan')}>
+                <div className="settlement-node">
                   <div className="settlement-marker">IV</div>
                   <h4>Multan</h4>
                   <p>Southern Periphery</p>
                 </div>
-                <div className="settlement-node" onClick={() => setSelectedBranch('lodhran')}>
+                <div className="settlement-node">
                   <div className="settlement-marker">V</div>
                   <h4>Lodhran</h4>
                   <p>Cotton Belt</p>
                 </div>
-                <div className="settlement-node" onClick={() => setSelectedBranch('muzaffargarh')}>
+                <div className="settlement-node">
                   <div className="settlement-marker">VI</div>
                   <h4>Muzaffargarh</h4>
                   <p>River Valley</p>
                 </div>
-                <div className="settlement-node" onClick={() => setSelectedBranch('bahawalpur')}>
+                <div className="settlement-node">
                   <div className="settlement-marker">VII</div>
                   <h4>Bahawalpur</h4>
                   <p>Sutlej Fringe</p>
